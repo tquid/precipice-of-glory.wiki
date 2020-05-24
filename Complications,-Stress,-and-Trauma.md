@@ -21,3 +21,5 @@ Also the "width" matters here. As one wag on the Cortex Discord put it:
 > d10 Desperate  
 > d12 Freezing  
 > sucks to be you
+
+Presumably this is some kind of game about outdoorsy risks, if it's using Stress. You can end up with the same thing with regular Complications without Stress or Trauma, so there's two distinct ways to be a walking baggage claim. Brad's _Soft Horizon_ games are a bit like this. Players decide if a PC is dead, but if you have enough Wounds and Debt (which are really nasty, as they reduce whole categories of skills), you may decide you want to retire that PC so you can get back in the action with a fresh one (and thankfully they're quite quick to create).
