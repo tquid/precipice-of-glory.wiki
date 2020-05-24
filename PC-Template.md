@@ -6,7 +6,7 @@
 * Understanding:
 * Wyrd: (only can take this if you have an appropriate Distinction. Also take a d6 Trauma that evinces how you got your magic)
 ## Distinctions (choose 3.)
-## Careers (15 points to distribute, plus 5 for specialties/assets)
+## [[Careers]] (15 points to distribute, plus 5 for specialties/assets)
 ## Signature Assets
 ## Stress
 * Injury:
