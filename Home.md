@@ -10,7 +10,9 @@ There's a light, or a blight, of civilization in the south. Romanized tribes hav
 
 Such is your world, as a Briton, or perhaps an auxiliary or even a retired soldier from some corner of the Empire. But you don't care about those things much. Beer, song, and sex; securing your immortality by the great feats you can boast of; revenge for your fallen friends or family; these are the sorts of things that put your feet on the road. Or perhaps the Wyrd has called and you have answered, communing with the gods or those darker things that lurk at the edges of the sensible.
 
-----
+# Setting details
+
+One of the nice things about an historical setting is other people have already done a lot of research for you: https://en.wikipedia.org/wiki/Iron_Age_tribes_in_Britain
 
 PCs:
 
