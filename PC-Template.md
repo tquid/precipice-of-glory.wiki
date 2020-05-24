@@ -11,6 +11,8 @@
 ## Stress
 * Injury:
 * Infamy:
+
+We may want more of these. _Wounded, Corrupted, Exhausted, Afraid, Impassioned_?
 ## Traumas
 ## Reputations (one d10, one d8, others at d6)
 ## Abilities
