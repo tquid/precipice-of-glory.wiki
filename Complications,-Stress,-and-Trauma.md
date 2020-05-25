@@ -8,7 +8,7 @@ Getting rid of the Complication is also contextual; but generally speaking, eith
 
 Stress is a way to theme what your problems are going to be, as the name and fictional positioning doesn't vary. Afraid D6 could have various causes but it is what it is. If you only use Stress, at one past D12, you are taken out. You might be dead. I personally am inclined to leave that up to you.
 
-Trauma, when you use it, gets added any time you get taken out from stress--so you get that hit that takes you past D12, and you pick up a D6 Trauma. Until you take care of the stress, and further hits go straight to the Trauma. Trauma past D12 is pretty definitively a PC that is gone for good.
+Trauma, when you use it, gets added any time you get taken out from stress--so you get that hit that takes you past D12, and you pick up a D6 Trauma. Until you take care of the stress, and further hits go straight to the Trauma (how are you still active after being Stressed Out? You can spend a PP to stay in; but you only keep one die for figuring your total). Trauma past D12 is pretty definitively a PC that is gone for good.
 
 So stress and trauma sound grittier, but in fact, they put a lot of plot armour between "in trouble" and "dead."
 So if we use Stress & Trauma, the main Gritty Dial is just what you decide those stresses in fact are.
