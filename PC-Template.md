@@ -18,7 +18,7 @@
 
 ## Traumas
 
-## Reputations (one d10, one d8, others at d6)
+## Relationships (one d10, one d8, others at d6)
 
 ## Abilities
 E.g. _Prophesy, Summoning, Hexing, Bless_
