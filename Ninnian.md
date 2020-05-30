@@ -7,8 +7,6 @@
 
 ## Attributes (default d8, may adjust up/down)
 
-
-
 *   Audacity: d8
 *   Guile: d6
 *   Might: d10
@@ -18,11 +16,12 @@
 
 ## Distinctions
 
-
-
 *   Slow and steady d8
+    * [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
 *   Member of the Aucissi (a tight-knit but not well-loved family) d8
+    * [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
 *   Open-minded d8
+    * [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
 
 
 ## Careers
