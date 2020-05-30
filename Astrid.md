@@ -20,7 +20,7 @@ Wyrd: d4
 
 *   Shady business connections - d8
     * [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
-    * [ ] Feed the Roman Wrath pool a d8 and create a d8 Asset for the scene.
+    * [ ] _It Fell off the Back of a Chariot_: Feed the Roman Wrath pool a d8 and create a d8 Asset for the scene.
 *   Fair and reasonable prices for fair and reasonable people -d8
     * [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
 *   Wench4Wench -d8
