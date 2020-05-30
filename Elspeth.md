@@ -18,6 +18,7 @@ Wyrd: d4
 
 Veteran & survivor - d8
 * [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
+* [ ] _Old War Wound_: Gain 1 PP when you step back your Might die for a scene as an old injury acts up.
   
 Resigned to an ill fate- d8
 * [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
