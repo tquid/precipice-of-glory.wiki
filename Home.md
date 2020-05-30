@@ -18,3 +18,6 @@ Such is your world, as a Briton, or perhaps an auxiliary or even a retired soldi
 PCs:
 
   * [[PC Template]]
+  * [[Astrid]]
+  * [[Elspeth]]
+  * [[Ninnian]]
