@@ -17,11 +17,13 @@ Wyrd: d4
 ## Distinctions (choose 3. D8)
 
 Veteran & survivor - d8
-
+* [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
+  
 Resigned to an ill fate- d8
+* [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
 
 Daughter of dead king - d8
-
+* [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
 
 ## Careers (Pick 5, can pick more than once, to step up; and 2 specialties. d6)
 
@@ -29,9 +31,11 @@ Druid -  d6 (poultices, herbs, minor wards and preparations, modest literacy, et
 
 Soldier - d6 (old chainmail!)
 
-Beggar - d6, specialty: pickpocketing - d6
+Beggar - d6
+* pickpocketing - d6
 
-Bard - d8, specialty: I play better when I’m drunk - d6
+Bard - d8
+* I play better when I’m drunk - d6
 
 
 ## Signature Assets (4, 1d8 or 2d6)
