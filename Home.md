@@ -12,7 +12,8 @@ Such is your world, as a Briton, or perhaps an auxiliary or even a retired soldi
 
 # Setting details
 
-One of the nice things about an historical setting is other people have already done a lot of research for you: https://en.wikipedia.org/wiki/Iron_Age_tribes_in_Britain
+* One of the nice things about an historical setting is other people have already done a lot of research for you: https://en.wikipedia.org/wiki/Iron_Age_tribes_in_Britain
+* https://en.wikipedia.org/wiki/Celtic_warfare
 
 PCs:
 
