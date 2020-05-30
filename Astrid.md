@@ -19,8 +19,14 @@ Wyrd: d4
 
 
 *   Shady business connections - d8
+    * [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
+    * [ ] Feed the Roman Wrath pool a d8 and create a d8 Asset for the scene.
 *   Fair and reasonable prices for fair and reasonable people -d8
+    * [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
 *   Wench4Wench -d8
+    * [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
+    * [ ] _Unconquered Conquests_: Step up a Complication involving an ex to step up your Guile.
+
 
 
 ## Careers (Pick 5, can pick more than once, to step up; and 2 specialties)
