@@ -22,6 +22,7 @@ Veteran & survivor - d8
   
 Resigned to an ill fate- d8
 * [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
+* [ ] _Well of course this_: 
 
 Daughter of dead king - d8
 * [x] Gain a Plot Point when you roll 1d4 instead of 1d8.
